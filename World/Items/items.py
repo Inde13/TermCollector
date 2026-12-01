@@ -17,7 +17,7 @@ class Container:
             if i.id == item_id:
                 i.quantity -= amount
                 if i.quantity <= 0:
-                    del i
+                    self.content.remove(i)
 
     def is_empty(self):
         return len(self.content) == 0
