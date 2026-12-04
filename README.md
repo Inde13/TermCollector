@@ -9,6 +9,7 @@
 ## 🏛️ Dependencies
 
 - pyyaml
+- rich
 - curses
 
 ## 🧩 How to play
@@ -25,12 +26,12 @@ if you don't have the dependency packages, run this first:
 
 On MacOS/Linux:
 ```
-pip install pyyaml
+pip install pyyaml rich
 ```
 
 On Windows
 ```
-pip install pyyaml windows-curses
+pip install pyyaml rich windows-curses
 ```
 
 Mind that the `curses` library support for Windows can present some instabilities.
