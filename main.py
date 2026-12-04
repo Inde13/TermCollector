@@ -1,6 +1,7 @@
 import curses
 from rich import print
 import yaml
+from pathlib import Path
 
 from Data.managers import StateManager, DataManager
 import Data.refs as ref
@@ -15,12 +16,14 @@ from World.Player.player import Player
 
 # Load the whole item 'database'
 
-with open('World/Items/itemdb.yml', 'r') as f:
+project_dir = Path(__file__).resolve().parent
+
+with open(project_dir / 'World' / 'Items' / 'itemdb.yml', 'r') as f:
     item_data = yaml.safe_load(f)
 
 # Load the game art
 
-with open("Data/art.yml", "r") as f:
+with open(project_dir / 'Data' / 'art.yml', 'r') as f:
     art = yaml.safe_load(f)
 
 # Main Game class
